@@ -9,8 +9,27 @@ The goal of this assignment is to practice developing and evaluating sampling ma
 Select one of the scenarios below and design a survey to meet the need(s) outlined in the prompt.
 
 1.	In two to three sentences, describe the purpose of your survey
+
+The purpose of my survey is to understand why there is a high turonver rate for people in lower level positions at a large tech company. I am investigating the cause for this issue by asking serval questions in hopes to reduce the turnover. 
+
 2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy.
+
+Target population: Entry level or low level position employees and employees who have left the company. 
+
+Sampling frame: Employees within the specific tech company 
+
+Sampling units: Employee emails as presumbly the company would have this information on file. 
+
+Sampling strategy: The survey would first be conducted anonymously so individuals who are still in the company or have already left can participate and leave their honest thoughts without repercussions. I would provide small cash incentives for people to participate and conduct the survery through online platform such as google forms or microsoft forms. The type of sampling would be purposive sampling as we are selecting participants that have specific knowledge on this tech company that can provide us with reasons why they decided to quit the company. 
+
+
 3.	Write a 5-10 question survey to address your chosen scenario below.
+
+1. Which department within the tech company was your position in?
+2. How long did you work at the tech company for? 
+3. Are you currently unemployed or have a position elsewhere? If so where? 
+4. How confident were you in doing day to day tasks from the training received at this company?
+5. What additional resources or assistance could we provide to support entry-level employees with? 
 
 ##### Scenarios
 1.	You work in the Human Resources Department at a large tech company. Over the past few months, the company has been experiencing a high turnover rate across many of its departments, specifically within the entry- and lower-level positions. The company wishes to understand why this turnover is happening, and what changes need to occur to improve employee satisfaction.
@@ -21,58 +40,22 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type
-2. Sample size
-3. Target population
-4. Sampling frame
-5. Survey mode(s) 
-6. Timeline
-7. Response rate
-8. Weights
-9. Data processing
-10. Cleaning, imputation, etc
-11. Sources of error
-12. Limitations, known biases, etc
+1. Sample type: Sample survey with a cross-sectional design. The samples are stratified based on the province or metropolitan area. One household member is randomly selected. 
+2. Sample size: 50,000; 40,000 electronic invitations were sent. They expected 24,000 questionnaires to be completed. 
+3. Target population: All persons 15 years of age and older living in the ten provinces of Canada, excluding full-time residents of institutions or terratories. 
+4. Sampling frame: landline and cellular telephone numbers from the census and adminstrative sources within Stats canada dwelling frame, which contains telephone numbers associated with an address. 
+5. Survey mode(s): Electronic questionnaire and computer-assisted telephone interviews. 
+6. Timeline: Past 12 months (2018-09-04 - 2018-12-28)
+7. Response rate: 41.9%
+8. Weights: WGHT_PER; basic weighting factor for analysis at the person level. it is a type of estimation weight. These are estimates based on the survey data so that they are representative of the target population. They also added bootstrap weights for the design based variance estimation. 
+9. Data processing: SSPE set of generalized processing steps so that the data could be processed in a timely fashion with high quality outputs. Also used the CATI system for wrror detection 
+10. Cleaning, imputation, etc: imputations were made using donor records slected through a score function. Partial nonresponse were also compared with donor records. The donor with the highest score was randomly selected. When donor imputation could not be used, mean among a pool of donors was used. 
+11. Sources of error: imperfect coverage, non-response, households without telephones, households with telephones outside of the covered frame, 
+12. Limitations, known biases, etc: small biases due to exclusion of indiviuduals from excluded populations such as the territories and institutional residents, people without phones,  
 13. Link to documentation and any additional sources used
 
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 
-# Your Changes
-
-## Part A - Survey Design: 
-
-The number of your chosen topic: `#`
-
-Describe the purpose of your survey:
-```
-write your answer here...
-```
-
-Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
-
-Your 5-10 question survey:
-```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
-
-## Part B - Survey Evaluation:
-
-Identify and describe survey features:
-
-```
-write your answer here
-```
 
 ## Rubric
 
